@@ -1,8 +1,8 @@
-# Welcome to the arduino-exercises wiki!
+# Arduino practical exercises and sketchbook
 
-## **Course**: **Computer electro-technician**
+**Course**: **Computer electro-technician**
 
-### **Subject: Microcontrollers and microcomputers**
+**Subject: Microcontrollers and microcomputers**
 
 Practical exercises for high school students with explanations and sketches for the Arduino microcontroller platform.
 
